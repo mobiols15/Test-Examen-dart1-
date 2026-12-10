@@ -1,7 +1,7 @@
 /// App constants for hardcoded strings and values
 class AppConstants {
   // ===== Welcome & Main Menu Messages =====
-  static const String welcomeMessage = '☕ === Welcome to CafeFlow - Cafe Shop Management System === ☕';
+  static const String welcomeMessage = '☕ === Welcome to CafeLow - Cafe Shop Management System === ☕';
   static const String mainMenuTitle = '--- MAIN MENU ---';
   static const String menuOption1 = '1. Manage Menu Items & Inventory';
   static const String menuOption2 = '2. Create New Order';
